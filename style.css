@@ -43,11 +43,6 @@
   font-weight: 600;
 }
 
-.list-hyperlink:focus {
-   background-color: 	#6547F5;
-   color: #FFFFFF;
-}
-
 .list-hyperlink:hover {
   background-color: #F0EBFF;
   color: #6547F5;
