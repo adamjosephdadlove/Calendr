@@ -62,7 +62,7 @@
   margin-right: 12px
 }
 
-.material-symbols-outlined {
+.material-symbols-outlined-search {
    width: 26px;
    height: 26px;
    color: #251078;
@@ -100,4 +100,32 @@
   font-size: 22px;
   font-weight: 500;
   color: #51499D;
+}
+
+.hero-create-event-btn {
+  background-color: #6040F5;
+  border: none;
+  border-radius: 25px;
+  box-shadow: 0 4px 12px rgba(101, 71, 245, 0.25);
+  padding: 16px 32px;
+}
+
+.hero-btn-flexbox {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  background-color: transparent;
+  padding: 0;
+  margin: 0;
+}
+
+.material-symbols-outlined-add {
+  width: 24px;
+  height: 24px;
+  color: #FFFFFF;
+}
+
+.hero-btn-text {
+  /* To be styled */
 }
