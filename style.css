@@ -1,3 +1,5 @@
+/* Navigation Styling */
+
 .navigation-bar {
   display: flex;
   justify-content: space-between;
@@ -66,15 +68,17 @@
    color: #251078;
 }
 
+/* Hero Styling */
+
 .hero-container {
-  background-color: #F5F0FF; /* Temporary */
-  /* Replacement: background-image: url([imgsrc]); */
+  background-image: url(blob:https://chatgpt.com/92edf878-22d6-4bda-b234-3d8d4fd75929); 
   border: 1px solid #F0EBFF;
   border-radius: 28px;
   height: 371px;
-  width: 95%;
+  width: 96%;
   margin: 0 auto 25px;
   padding: 35px 80px 31px 80px;
+  box-sizing: border-box;
 }
 
 .hero-title {
