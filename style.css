@@ -116,7 +116,7 @@
   padding: 10px 24px;
   height: 44px;
   width: auto;
-  transition: all 0.25 ease;
+  transition: all 0.25s ease;
 }
 
 .hero-create-event-btn:hover {
