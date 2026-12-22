@@ -4,7 +4,7 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  position: sticky;
+  position: fixed;
   height: 70px;
   width: 96%;
   margin: 15px 2% 25px 2%;
@@ -90,7 +90,7 @@
   letter-spacing: -2px;
   color: #080D3D; 
   margin-top: 0;
-  margin-bottom: 12px;
+  margin-bottom: 42px;
 }
 
 .hero-span {
@@ -105,7 +105,7 @@
   font-weight: 500;
   color: #51499D;
   margin-top: 0;
-  margin-bottom: 20px;
+  margin-bottom: 48px;
 }
 
 .hero-create-event-btn {
@@ -114,7 +114,7 @@
   border-radius: 25px;
   box-shadow: 0 4px 12px rgba(101, 71, 245, 0.25);
   padding: 10px 24px;
-  height: 44px;
+  height: 54px;
   width: auto;
   transition: all 0.5s ease;
 }
