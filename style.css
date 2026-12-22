@@ -65,3 +65,35 @@
    height: 26px;
    color: #251078;
 }
+
+.hero-container {
+  background-color: #F5F0FF; /* Temporary */
+  /* Replacement: background-image: url([imgsrc]); */
+  border: 1px solid #F0EBFF;
+  border-radius: 28px;
+  height: 371px;
+  width: 95%;
+  margin: 0 auto 25px;
+  padding: 35px 80px 31px 80px;
+}
+
+.hero-title {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 76px;
+  font-weight: 800;
+  letter-spacing: -2px;
+  color: #080D3D;
+}
+
+.hero-span {
+  background: linear-gradient(90deg, #673BF5, #6338F2, #5F35EF, #5A32EC, #552FEA);
+  color: transparent;
+  background-clip: text;
+}
+
+.hero-text {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 22px;
+  font-weight: 500;
+  color: #51499D;
+}
