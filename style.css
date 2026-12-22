@@ -75,7 +75,7 @@
   background-size: 100% 100%;
   border: 1px solid #F0EBFF;
   border-radius: 28px;
-  height: 390px;
+  height: 415px;
   width: 96%;
   margin: 0 auto 25px;
   padding: 35px 80px 31px 80px;
@@ -110,7 +110,7 @@
   border-radius: 25px;
   box-shadow: 0 4px 12px rgba(101, 71, 245, 0.25);
   padding: 10px 24px;
-  height: ;
+  height: 44px;
   width: auto;
   transition: all 0.25 ease;
 }
