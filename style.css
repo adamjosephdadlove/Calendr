@@ -71,14 +71,11 @@
 /* ============ Hero Styling ============ */
 
 .hero-container {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
   background-image: url("./Pastel 3D Calendar Banner.png"); 
   background-size: 100% 100%;
   border: 1px solid #F0EBFF;
   border-radius: 28px;
-  height: 435px;
+  height: 375px;
   width: 96%;
   margin: 0 auto 25px;
   padding: 35px 80px 31px 80px;
