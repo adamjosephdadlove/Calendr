@@ -1,6 +1,6 @@
 # cALenDr — Your Schedule, Organized.
 
-**cALenDr** is a modern personal scheduling and event-management application designed to simplify everyday organization and time management.
+**cALenDr** is a modern personal scheduling and event-management application designed for teachers/educators to simplify everyday organization and time management.
 
 ### Core Capabilities
 
@@ -22,3 +22,9 @@
 ### Overall Experience
 
 cALenDr combines practical scheduling capabilities with a clean, modern lavender-themed interface, making everyday event organization simple, accessible, and visually enjoyable.
+
+### Why you should choose us
+
+**We prefer simplicity:** We have a platform with intuitive navigation that is quick and easy to use with enhancing elements that are convenient to use. 
+
+**Note:** This README.md has AI-generated content.
