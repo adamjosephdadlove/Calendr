@@ -25,6 +25,6 @@ cALenDr combines practical scheduling capabilities with a clean, modern lavender
 
 ### Why you should choose us
 
-**We prefer simplicity:** We have a platform with intuitive navigation that is quick and easy to use with enhancing elements that are convenient to use. 
+**We prefer simplicity:** We have a platform with intuitive navigation that is quick and easy to access, with enhancing elements that are convenient to use. 
 
 **Note:** This README.md has AI-generated content.
