@@ -4,13 +4,15 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  position: fixed;
+  position: sticky;
   height: 70px;
   width: 96%;
   margin: 15px 2% 25px 2%;
   border: 2px solid #E7E2FF;
   box-shadow: 0 4px 16px rgba(101, 71, 245, 0.08);
   border-radius: 20px;
+  background-color: #FFFFFF;
+  x-index: 999;
 }
 
 .brand-logo {
@@ -75,7 +77,7 @@
   background-size: 100% 100%;
   border: 1px solid #F0EBFF;
   border-radius: 28px;
-  height: 375px;
+  height: 391px;
   width: 96%;
   margin: 0 auto 25px;
   padding: 35px 80px 31px 80px;
@@ -90,7 +92,7 @@
   letter-spacing: -2px;
   color: #080D3D; 
   margin-top: 0;
-  margin-bottom: 42px;
+  margin-bottom: 46px;
 }
 
 .hero-span {
